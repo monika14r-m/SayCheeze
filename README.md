@@ -30,7 +30,7 @@ LumaFrame brings the photo booth experience to the web, allowing users to captur
 ## Getting Started
 
 ```bash
-git clone https://github.com/monika14r-m/LumaFrame.git
+git clone https://github.com/monika14r-m/SayCheeze.git
 
 cd LumaFrame
 ```
