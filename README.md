@@ -1,10 +1,10 @@
-# SayCheeze
+# LumaFrame
 
 A browser-based photo booth application that enables webcam capture, image editing, custom layouts, visual effects, and instant photo strip generation.
 
 ## Overview
 
-SayCheeze brings the photo booth experience to the web, allowing users to capture photos from their camera or upload existing images, apply creative filters, customize frames and captions, and export polished photo strips directly from the browser.
+LumaFrame brings the photo booth experience to the web, allowing users to capture photos from their camera or upload existing images, apply creative filters, customize frames and captions, and export polished photo strips directly from the browser.
 
 ## Features
 
@@ -30,9 +30,9 @@ SayCheeze brings the photo booth experience to the web, allowing users to captur
 ## Getting Started
 
 ```bash
-git clone https://github.com/monika14r-m/SayCheeze.git
+git clone https://github.com/monika14r-m/LumaFrame.git
 
-cd SayCheeze
+cd LumaFrame
 ```
 
 Open `index.html` in your browser or run:
